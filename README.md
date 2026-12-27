@@ -19,7 +19,7 @@ Superso Live includes a Go API, React dashboard, and JavaScript/TypeScript and F
 | Project | Focus |
 | :--- | :--- |
 | [Superso Live](https://github.com/abdullahiissacksheikh-max/superso_live) | Backend platform |
-| [Superso SDK](https://github.com/abdullahiissacksheikh-max/superso_sdk) | TypeScript SDK |
+| [Superso SDK](https://github.com/abdullahiissacksheikh-max/superso_sdk) · [npm](https://www.npmjs.com/package/supersosdk) | TypeScript SDK |
 | [Superso Flutter SDK](https://github.com/abdullahiissacksheikh-max/superso_flutter_sdk) | Flutter SDK repository |
 
 > **Flutter SDK:** See the [README](https://github.com/abdullahiissacksheikh-max/superso_flutter_sdk#readme) for current availability and installation.
