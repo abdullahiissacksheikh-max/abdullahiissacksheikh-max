@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Abdullahi Issack Bile 👋
 
-<!--
-**abdullahiissacksheikh-max/abdullahiissacksheikh-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent developer · Founder & maintainer of [Superso Live](https://superso.live)**
 
-Here are some ideas to get you started:
+I build accessible backend infrastructure, developer tools and SDKs to simplify application development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Superso Live 🌐](https://superso.live) · [Facebook](https://web.facebook.com/profile.php?id=61590134174415)
+
+---
+
+## 🚀 Building Superso Live
+
+I'm building a backend-as-a-service platform that brings authentication, databases, storage, realtime communication and notifications together for developers.
+
+Superso Live includes a Go API, React dashboard, and JavaScript/TypeScript and Flutter SDKs.
+
+### Explore the projects
+
+| Project | Focus |
+| :--- | :--- |
+| [Superso Live](https://github.com/abdullahiissacksheikh-max/superso_live) | Backend platform |
+| [Superso Dart](https://github.com/abdullahiissacksheikh-max/superso_dart) | Flutter & Dart SDK |
+| [Superso Flutter SDK](https://github.com/abdullahiissacksheikh-max/superso_flutter_sdk) | Flutter SDK repository |
+
+## 🛠️ Technologies
+
+Go · TypeScript · JavaScript · React · Dart · Flutter
+
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+
+## 🌍 Mission
+
+Making technology more accessible and affordable for independent developers, students and emerging communities.
