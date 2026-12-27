@@ -22,6 +22,8 @@ Superso Live includes a Go API, React dashboard, and JavaScript/TypeScript and F
 | [Superso Dart](https://github.com/abdullahiissacksheikh-max/superso_dart) | Flutter & Dart SDK |
 | [Superso Flutter SDK](https://github.com/abdullahiissacksheikh-max/superso_flutter_sdk) | Flutter SDK repository |
 
+> **Flutter SDK:** See the [README](https://github.com/abdullahiissacksheikh-max/superso_flutter_sdk#readme) for current availability and installation.
+> 
 ## 🛠️ Technologies
 
 Go · TypeScript · JavaScript · React · Dart · Flutter
